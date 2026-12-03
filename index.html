@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090914">
+  <title>DEVKYYY STORE — Digital Service</title>
+  <meta name="description" content="Panel, bot WhatsApp, dan jasa digital dari DEVKYYY STORE.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">D</span><span>DEVKYYY<span class="brand-muted"> STORE</span></span></a>
+    <nav><a href="#produk">Produk</a><a href="#layanan">Layanan</a><a href="#cara">Cara Order</a></nav>
+    <button class="account-button" id="openAuth">Akun</button><button class="cart-button" id="openCart" aria-label="Buka keranjang"><svg viewBox="0 0 24 24"><path d="M3 4h2l2.1 11.1a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 1.9-1.4L22 9H6"/><circle cx="10" cy="21" r="1"/><circle cx="18" cy="21" r="1"/></svg><span>Keranjang</span><b id="cartCount">0</b></button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> DIGITAL PRODUCT & SERVICE</div>
+        <h1>Upgrade kebutuhan<br><span class="gradient-text">digital kamu.</span></h1>
+        <p>Temukan panel, bot WhatsApp, dan layanan setup digital dalam satu tempat. Order lebih simpel, dukungan lebih jelas.</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="#produk">Jelajahi Produk <span>↗</span></a><a class="btn btn-ghost" href="#cara">Cara order</a></div>
+        <div class="hero-stats"><div><strong>24/7</strong><small>Order online</small></div><i></i><div><strong>Fast</strong><small>Respon admin</small></div><i></i><div><strong>Secure</strong><small>Proses transparan</small></div></div>
+      </div>
+      <div class="hero-art" aria-label="Ilustrasi teknologi">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="core-card"><div class="core-icon"><svg viewBox="0 0 64 64"><path d="M12 17 32 6l20 11v30L32 58 12 47z"/><path d="m12 17 20 12 20-12M32 29v29M22 12l20 12"/></svg></div><span>DEVKYYY</span><strong>STORE</strong><small>DIGITAL ECOSYSTEM</small></div>
+        <span class="float-tag tag-one">✦ BOT SERVICE</span><span class="float-tag tag-two">⌘ PANEL HOSTING</span><span class="float-tag tag-three">⚡ QUICK ORDER</span>
+      </div>
+    </section>
+
+    <section class="trust-strip"><span>✦ PRODUK DIGITAL</span><span>✦ JASA SETUP</span><span>✦ SUPPORT ADMIN</span><span>✦ PEMBAYARAN KIPAY</span></section>
+
+    <section class="section" id="produk">
+      <div class="section-heading"><div><div class="eyebrow">STORE CATALOG</div><h2>Pilih kebutuhanmu<span class="gradient-text">.</span></h2><p>Produk dan layanan pilihan untuk kebutuhan digital kamu.</p></div><div class="filter-wrap"><button class="filter active" data-filter="Semua">Semua</button><button class="filter" data-filter="Panel">Panel</button><button class="filter" data-filter="Bot WhatsApp">Bot WA</button><button class="filter" data-filter="Jasa">Jasa</button></div></div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="service-banner" id="layanan"><div><div class="eyebrow">BUTUH BANTUAN?</div><h2>Perlu setup atau<br><span class="gradient-text">custom layanan?</span></h2><p>Konsultasikan kebutuhan instalasi, konfigurasi bot, maintenance, atau pengujian keamanan yang dilakukan dengan izin.</p><a class="btn btn-primary" id="contactAdmin" href="#" target="_blank" rel="noopener">Hubungi Admin <span>↗</span></a></div><div class="service-symbol"><svg viewBox="0 0 180 180"><path d="M90 12 160 52v76l-70 40-70-40V52z"/><path d="M90 12v78m0 0 70-38M90 90l-70-38m70 38v78"/><circle cx="90" cy="90" r="28"/></svg><span>BUILD • CONFIGURE • SUPPORT</span></div></section>
+
+    <section class="section how-section" id="cara"><div class="section-heading"><div><div class="eyebrow">SIMPLE PROCESS</div><h2>Cara order<span class="gradient-text">.</span></h2></div></div><div class="steps"><article><b>01</b><h3>Pilih produk</h3><p>Pilih panel atau layanan yang kamu butuhkan lalu masukkan ke keranjang.</p></article><article><b>02</b><h3>Isi kontak</h3><p>Masukkan nama dan nomor WhatsApp aktif untuk detail pesanan.</p></article><article><b>03</b><h3>Bayar via Kipay</h3><p>Buka halaman pembayaran Kipay dan ikuti instruksi pembayaran yang tersedia.</p></article><article><b>04</b><h3>Konfirmasi</h3><p>Kirim kode pesanan ke admin. Pesanan diproses setelah pembayaran diverifikasi.</p></article></div></section>
+  </main>
+
+ 
+    <section class="section admin-section" id="adminPanel" hidden>
+      <div class="section-heading"><div><div class="eyebrow">STORE MANAGEMENT</div><h2>Admin dashboard<span class="gradient-text">.</span></h2><p>Kelola produk dan pesanan DEVKYYY STORE.</p></div><button class="btn btn-ghost" id="refreshAdmin">Refresh data</button></div>
+      <div class="admin-stats"><div><small>Total pesanan</small><strong id="adminOrderCount">0</strong></div><div><small>Menunggu pembayaran</small><strong id="adminPendingCount">0</strong></div><div><small>Pesanan selesai</small><strong id="adminCompletedCount">0</strong></div><div><small>Omzet terverifikasi</small><strong id="adminRevenue">Rp0</strong></div><div><small>Total produk</small><strong id="adminProductCount">0</strong></div></div>
+      <div class="admin-columns">
+        <div class="admin-box"><h3>Tambah produk</h3><form id="adminProductForm" class="admin-form">
+          <label>Nama produk<input id="newProductName" required></label>
+          <label>Kategori<select id="newProductCategory"><option>Panel</option><option>Bot WhatsApp</option><option>Jasa</option></select></label>
+          <label>Harga (Rupiah)<input id="newProductPrice" type="number" min="1" required></label>
+          <label>Deskripsi<input id="newProductDesc" required></label>
+          <button class="btn btn-primary" type="submit">Tambah produk</button>
+        </form></div>
+        <div class="admin-box"><h3>Voucher diskon</h3><form id="voucherForm" class="admin-form"><label>Kode voucher<input id="voucherCode" required maxlength="20" placeholder="HEMAT10"></label><label>Jenis diskon<select id="voucherType"><option value="percent">Persentase (%)</option><option value="fixed">Potongan tetap (Rp)</option></select></label><label>Nilai diskon<input id="voucherValue" type="number" min="1" required></label><label>Berlaku sampai (opsional)<input id="voucherExpiry" type="date"></label><button class="btn btn-primary" type="submit">Buat voucher</button></form><div id="adminVouchers" class="admin-list" style="margin-top:12px">Belum ada voucher.</div></div><div class="admin-box"><h3>Daftar pesanan</h3><div id="adminOrders" class="admin-list">Belum ada data.</div></div>
+      </div>
+      <div class="admin-box"><h3>Daftar produk</h3><div id="adminProducts" class="admin-list">Belum ada data.</div></div>
+    </section>
+
+  <footer class="site-footer"><div class="footer-brand"><a class="brand" href="#"><span class="brand-mark">D</span><span>DEVKYYY<span class="brand-muted"> STORE</span></span></a><p>© <span id="year"></span> DEVKYYY STORE. Digital services, made simple.</p><p class="footer-help">Jika ada kendala, hubungi admin melalui Live Chat.</p></div><div class="footer-social"><span>IKUTI & HUBUNGI KAMI</span><a href="https://www.tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok DEVKYYY">TikTok ↗</a><span class="footer-contact">WhatsApp: 083153748409</span><a href="#produk">Kembali ke atas ↑</a></div></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Keranjang belanja">
+    <div class="drawer-head"><div><div class="eyebrow">YOUR ORDER</div><h2>Keranjang</h2></div><button class="icon-button" id="closeCart" aria-label="Tutup">✕</button></div>
+    <div class="cart-items" id="cartItems"><div class="empty-cart">Keranjang masih kosong.</div></div>
+    <div class="cart-total"><span>Total</span><strong id="cartTotal">Rp0</strong></div>
+    <div class="voucher-entry"><label for="checkoutVoucher">Kode voucher diskon</label><div><input id="checkoutVoucher" placeholder="Masukkan kode voucher"><button type="button" id="applyVoucher">Pakai</button></div><small id="voucherMessage">Masukkan kode voucher jika punya.</small><div class="voucher-saving" id="voucherSaving" hidden></div></div>
+    <form id="checkoutForm" class="checkout-form">
+      <label>Nama<input id="customerName" required placeholder="Nama kamu"></label>
+      <label>Nomor WhatsApp<input id="customerPhone" required inputmode="tel" placeholder="08xxxxxxxxxx"></label>
+      <button class="btn btn-primary full" type="submit">Buat Pesanan & Bayar ↗</button>
+      <small>Setelah membuat pesanan, kamu akan diarahkan ke halaman pembayaran publik Kipay. Pastikan nominal sesuai total pesanan.</small>
+    </form>
+  </aside>
+  <section class="auth-modal" id="authModal" aria-label="Akun pengguna">
+    <div class="auth-card">
+      <div class="promo-welcome"><span class="promo-label">PROMO MEMBER</span><h2>Ayo daftar untuk berlangganan di <span>DEVKYYY</span></h2><p>Buat akun sekarang dan nikmati layanan digital DEVKYYY STORE. Mulai langkahmu dengan mendaftar hari ini.</p><button class="promo-register" id="promoRegister" type="button">Ayo Daftar <span>↗</span></button></div>
+      <div class="eyebrow">DEVKYYY ACCOUNT</div><h2 id="authTitle">Masuk akun</h2>
+      <p id="authMessage">Masuk atau daftar untuk mulai berlangganan di DEVKYYY.</p>
+      <form id="authForm">
+        <label id="authNameWrap" hidden>Nama<input id="authName" autocomplete="name" placeholder="Nama kamu"></label>
+        <label>Email<input id="authEmail" type="email" autocomplete="email" required placeholder="nama@email.com"></label>
+        <label>Password<input id="authPassword" type="password" autocomplete="current-password" required minlength="6" placeholder="Minimal 6 karakter"></label>
+        <button class="btn btn-primary full" id="authSubmit" type="submit">Masuk</button>
+      </form>
+      <div class="auth-links"><button id="forgotPassword">Lupa kata sandi?</button><button id="toggleAuth">Belum punya akun? Daftar</button></div>
+      <div id="accountArea" hidden><p id="accountEmail"></p><div class="customer-orders"><h3>Pesanan Saya</h3><div id="customerOrders" class="admin-list">Memuat pesanan...</div></div><button class="btn btn-ghost full" id="logoutButton">Keluar</button><div id="adminNotice"></div></div>
+    </div>
+  </section>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" defer></script>
+  <script src="app.js" defer></script>
+  <script type="module" src="firebase-app.js"></script>
+
+  <!--Start of Tawk.to Script-->
+  <script type="text/javascript">
+  var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+  (function(){
+  var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+  s1.async=true;
+  s1.src='https://embed.tawk.to/6b1162a862dd633cbc31c4bb/default';
+  s1.charset='UTF-8';
+  s1.setAttribute('crossorigin','*');
+  s0.parentNode.insertBefore(s1,s0);
+  })();
+  </script>
+  <!--End of Tawk.to Script-->
+
+</body>
+</html>
